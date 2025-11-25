@@ -1,0 +1,28 @@
+﻿@model IEnumerable<_07_Student_University.Models.University>
+
+@{
+    ViewBag.Title = "校区列表";
+}
+
+<h2>校区管理</h2>
+
+<p>
+    @Html.ActionLink("新增校区", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>校区名称</th>
+        <th>操作</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>
+                @Html.ActionLink("查看详情", "Details", new { id = item.Id }) |
+                @Html.ActionLink("编辑", "Edit", new { id = item.Id }) |
+                @Html.ActionLink("删除", "Delete", new { id = item.Id })
+            </td>
+        </tr>
+    }
+</table>
