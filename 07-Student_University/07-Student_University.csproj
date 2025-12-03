@@ -138,6 +138,7 @@
       <DependentUpon>202511181147343_InitialCreate.cs</DependentUpon>
     </Compile>
     <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Models\View.cs" />
     <Compile Include="Models\AppDbContext.cs" />
     <Compile Include="Models\Student.cs" />
     <Compile Include="Models\University.cs" />

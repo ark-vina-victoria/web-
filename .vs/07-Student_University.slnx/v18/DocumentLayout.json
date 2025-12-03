@@ -3,20 +3,56 @@
   "WorkspaceRootPath": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\views\\campuses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\campuses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\models\\university.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\models\\university.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|c:\\users\\guhuai\\desktop\\code2\\web\\07-student_university\\07-student_university\\controllers\\campusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\controllers\\campusescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\views\\campuses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\campuses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\views\\campuses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\views\\campuses\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\models\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\models\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-student_university\\models\\1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{858330D5-6CB3-4D82-B795-3CCAC5FFC425}|07-Student_University\\07-Student_University.csproj|solutionrelative:07-student_university\\models\\1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +62,140 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "07-Student_University\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:18:22.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "07-Student_University\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:36:36.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\Student.cs",
+              "RelativeToolTip": "07-Student_University\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:16:48.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "University.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\University.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Models\\University.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\University.cs",
+              "RelativeToolTip": "07-Student_University\\Models\\University.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:17:52.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "07-Student_University\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "07-Student_University\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T16:15:16.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "07-Student_University\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "07-Student_University\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T16:15:16.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "07-Student_University\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwHQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:37:41.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "07-Student_University\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:16:45.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CampusesController.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\CampusesController.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Controllers\\CampusesController.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Controllers\\CampusesController.cs",
+              "RelativeToolTip": "07-Student_University\\Controllers\\CampusesController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T10:16:44.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Campuses\\Create.cshtml",
+              "RelativeDocumentMoniker": "07-Student_University\\Views\\Campuses\\Create.cshtml",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Campuses\\Create.cshtml",
+              "RelativeToolTip": "07-Student_University\\Views\\Campuses\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T16:15:12.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Campuses\\Index.cshtml",
               "RelativeDocumentMoniker": "07-Student_University\\Views\\Campuses\\Index.cshtml",
@@ -42,41 +207,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Campuses\\Create.cshtml",
-              "RelativeDocumentMoniker": "07-Student_University\\Views\\Campuses\\Create.cshtml",
-              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Campuses\\Create.cshtml",
-              "RelativeToolTip": "07-Student_University\\Views\\Campuses\\Create.cshtml",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAAACIAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T16:15:12.647Z",
-              "EditorCaption": ""
+              "DocumentIndex": 11,
+              "Title": "View.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\View.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Models\\View.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\View.cs",
+              "RelativeToolTip": "07-Student_University\\Models\\View.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:36:34.557Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Create.cshtml",
-              "RelativeDocumentMoniker": "07-Student_University\\Views\\Students\\Create.cshtml",
-              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Create.cshtml",
-              "RelativeToolTip": "07-Student_University\\Views\\Students\\Create.cshtml",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAgwDQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T16:15:16.079Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Index.cshtml",
-              "RelativeDocumentMoniker": "07-Student_University\\Views\\Students\\Index.cshtml",
-              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Views\\Students\\Index.cshtml",
-              "RelativeToolTip": "07-Student_University\\Views\\Students\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T16:15:16.762Z"
+              "DocumentIndex": 12,
+              "Title": "1.cs",
+              "DocumentMoniker": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\1.cs",
+              "RelativeDocumentMoniker": "07-Student_University\\Models\\1.cs",
+              "ToolTip": "C:\\Users\\guhuai\\Desktop\\code2\\web\\07-Student_University\\07-Student_University\\Models\\1.cs",
+              "RelativeToolTip": "07-Student_University\\Models\\1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:34:34.511Z"
             }
           ]
         }
